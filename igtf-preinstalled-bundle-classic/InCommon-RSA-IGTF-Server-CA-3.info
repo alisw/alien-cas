@@ -6,6 +6,6 @@ crl_url = http://crl.usertrust.com/InCommonRSAIGTFServerCA3.crl
 requires = USERTrustRSACertificationAuthority
 email = admin@incommon.org
 status = accredited:classic
-version = 1.134
+version = 1.149
 sha1fp.0 = 6A:F9:A4:7F:00:4F:34:14:35:0D:A7:76:BF:9C:D3:A2:17:D1:D0:16
 subjectdn = "/C=US/O=Internet2/CN=InCommon RSA IGTF Server CA 3"

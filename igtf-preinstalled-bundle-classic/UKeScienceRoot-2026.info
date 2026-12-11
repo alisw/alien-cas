@@ -1,0 +1,11 @@
+#
+# @(#)UKeScienceRoot-2026.info
+#
+alias = UKeScienceRoot-2026
+url = http://www.grid-support.ac.uk/ca/
+crl_url = http://crl.ca.ngs.ac.uk/crl/uk-root-crl.der
+email = support@grid-support.ac.uk
+status = accredited:classic
+version = 1.149
+sha1fp.0 = D1:DF:C4:BA:F4:E0:68:E0:11:EC:B0:C0:20:FE:88:6D:1C:9A:55:91
+subjectdn = "/C=UK/O=eScienceRoot/OU=Authority/CN=UK e-Science Root 2026"

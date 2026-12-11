@@ -1,9 +1,8 @@
 # @(#)policy-igtf-iota.info - IGTF iota authorities
-# Generated Tuesday, 04 Mar, 2025
+# Generated Sunday, 22 Nov, 2026
 alias = policy-igtf-iota
-version = 1.134
-requires = RCauth-Pilot-ICA-G1 = 1.134, \
-    cilogon-basic = 1.134
-subjectdn = "/DC=eu/DC=rcauth/O=Certification Authorities/CN=Research and Collaboration Authentication Pilot G1 CA", \
-    "/DC=org/DC=cilogon/C=US/O=CILogon/CN=CILogon Basic CA 1"
-obsoletes = CERN-LCG-IOTA-CA
+version = 1.149
+requires = RCauth-Pilot-ICA-G1 = 1.149
+subjectdn = "/DC=eu/DC=rcauth/O=Certification Authorities/CN=Research and Collaboration Authentication Pilot G1 CA"
+obsoletes = CERN-LCG-IOTA-CA, \
+    cilogon-basic

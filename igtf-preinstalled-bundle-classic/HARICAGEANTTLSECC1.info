@@ -9,6 +9,6 @@ url = https://security.geant.org/trusted-certificate-services/
 email = tcs-pma@lists.geant.org
 requires = HARICATLSECCRootCA2021
 status = accredited:classic
-version = 1.134
+version = 1.149
 sha1fp.0 = CC:73:33:46:67:05:F1:43:BE:7D:76:DD:B8:E7:74:40:7A:3D:91:C8
 subjectdn = "/C=GR/O=Hellenic Academic and Research Institutions CA/CN=GEANT TLS ECC 1"

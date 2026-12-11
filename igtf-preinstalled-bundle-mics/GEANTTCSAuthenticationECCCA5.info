@@ -9,6 +9,6 @@ url = https://security.geant.org/trusted-certificate-services/
 email = tcs-pma@lists.geant.org
 requires = GEANTTCSRETrustECCRootCA5
 status = accredited:mics
-version = 1.134
+version = 1.149
 sha1fp.0 = 95:45:0E:B1:BB:D3:E0:DE:5A:FC:BE:86:01:12:52:08:00:F7:7A:85
 subjectdn = "/C=NL/O=GEANT Vereniging/CN=GEANT TCS Authentication ECC CA 5"

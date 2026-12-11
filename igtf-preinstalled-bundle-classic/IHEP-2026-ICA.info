@@ -1,0 +1,11 @@
+# IHEP ICA 2026 metadata for APGridPMA/IGTF packaging.
+alias = IHEP-2026-ICA
+ca_url = http://gridca.ihep.ac.cn/download/Institute_of_High_Energy_Physics_Certification_Authority_2026.crt
+crl_url = http://gridca.ihep.ac.cn/download/Institute_of_High_Energy_Physics_Certification_Authority_2026.crl
+email = hanx@ihep.ac.cn
+status = accredited:classic
+url = https://gridca.ihep.ac.cn/
+policy_url = http://gridca.ihep.ac.cn/download/cps/IHEP-CA-CP-CPS-v2.pdf
+version = 1.149
+sha1fp.0 = 11:B9:6E:0A:02:CE:28:21:82:54:98:A7:ED:0D:66:8C:F1:BC:53:5A
+subjectdn = "/C=CN/O=HEP/CN=Institute of High Energy Physics Certification Authority 2026"

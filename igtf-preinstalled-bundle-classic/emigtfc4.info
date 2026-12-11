@@ -10,6 +10,6 @@ url = https://emudhra.com/products/digital-certificates
 email = support@emsign.com
 requires = eMudhra-TrustedRootCAC4
 status = accredited:classic
-version = 1.134
+version = 1.149
 sha1fp.0 = 47:59:35:24:86:12:3C:6F:46:DC:69:09:BD:C6:A7:C2:46:B6:39:B1
 subjectdn = "/C=US/O=eMudhra Inc./CN=emSign Issuing CA IGTF - C4"

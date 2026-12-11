@@ -1,0 +1,14 @@
+#
+# @(#)DZeScienceG2.info
+# Information for CA DZ e-Science Gen 2 (2026)
+#   
+alias = DZeScienceG2
+ca_url = https://ca.grid.arn.dz/pki/pub/cacert/cacertG2.pem
+crl_url = http://ca.grid.arn.dz/pki/pub/crl/cacrlG2.crl
+policy_url = https://ca.grid.arn.dz/pki/pub/home/cp_cps.htm
+email = ca@grid.arn.dz
+status = accredited:classic
+url = http://www.grid.arn.dz
+version = 1.149
+sha1fp.0 = 73:23:54:D2:57:9A:51:D9:0B:4E:F0:25:B2:BC:78:4A:8C:18:A4:2D
+subjectdn = "/DC=DZ/DC=ARN/O=DZ e-Science GRID/CN=DZ e-Science CA G2"

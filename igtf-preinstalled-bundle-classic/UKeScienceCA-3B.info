@@ -1,0 +1,12 @@
+#
+# @(#)UKeScienceCA-3B.info
+#
+alias = UKeScienceCA-3B
+requires = UKeScienceRoot-2026
+url = http://www.grid-support.ac.uk/ca/
+crl_url = http://crl.ca.ngs.ac.uk/crl/escience3b.crl
+email = support@grid-support.ac.uk
+status = accredited:classic
+version = 1.149
+sha1fp.0 = 7E:90:D9:FB:5F:77:75:34:4E:73:EC:75:BC:62:51:B6:04:D8:9F:09
+subjectdn = "/C=UK/O=eScienceCA/OU=Authority/CN=UK e-Science CA 3B"
